@@ -13,7 +13,7 @@ I’m an aspiring software engineer drawn to low-level systems and backend devel
 
 ## `$ cat learning.md`
 
-I’m studying data structures, algorithms, and machine learning. I’m also learning to work more comfortably in the terminal with Bash and Neovim.
+I'm currently sharpening my C/C++ skills through hands-on projects while exploring my growing interest in quantitative finance and machine learning. I'm also getting more comfortable working in the terminal with Bash and Neovim.
 
 ## `$ ls ~/toolbox`
 
