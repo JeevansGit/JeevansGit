@@ -23,7 +23,7 @@ I'm currently sharpening my C/C++ skills through hands-on projects while explori
 
 **Backend & databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=75B9F0) ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=62C8FA) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=58D67B) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=8CCB56) ![Express](https://img.shields.io/badge/Express-161B22?style=for-the-badge&logo=express&logoColor=EEEEEE)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=75B9F0) ![SQLite](https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=62C8FA) 
 
 **Data & machine learning**
 
