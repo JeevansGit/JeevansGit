@@ -1,7 +1,7 @@
 <h1 align="center"><samp>Jeevan Saji</samp></h1>
 <p align="center"><samp>Computer Science · University at Albany · Expected graduation 2028</samp></p>
 
-## `$ whoami`
+## `$ bio`
 
 I’m an aspiring software engineer drawn to low-level systems and backend development. I’m especially interested in how computer architecture and memory management affect the speed of machine learning applications.
 
